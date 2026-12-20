@@ -1,1 +1,1 @@
-const API_BASE_URL = "https://REPLACE-WITH-YOUR-RENDER-URL.onrender.com";
+const API_BASE_URL = "https://portfolio-api-12oj.onrender.com";
